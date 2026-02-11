@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Catálogo</title>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<h1>Catálogo de Produtos</h1>
+
+<div id="admin-login">
+<h2>Login do Administrador</h2>
+<input type="password" id="admin-senha" placeholder="Digite a senha"/>
+<button onclick="loginAdmin()">Entrar</button>
+</div>
+
+<div id="admin-area" style="display:none;">
+<h2>Gerenciar Estoque</h2>
+<input type="text" id="nome-produto" placeholder="Nome do Produto"/>
+<input type="number" id="preco-produto" placeholder="Preço"/>
+<input type="file" id="imagem-produto" accept="image/*"/>
+<button onclick="adicionarProduto()">Adicionar Produto</button>
+<ul id="lista-admin"></ul>
+</div>
+
+<div class="catalogo" id="catalogo"></div>
+
+<div id="carrinho">
+<h2>Carrinho</h2>
+<ul id="carrinho-lista"></ul>
+<div id="valor-total"><strong>Total: R$ 0,00</strong></div>
+<button onclick="enviarPedido()">Enviar Pedido pelo WhatsApp</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

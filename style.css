@@ -1,0 +1,7 @@
+
+body { font-family: Arial, sans-serif; margin:20px; }
+.catalogo { display:flex; flex-wrap:wrap; gap:20px; }
+.produto { border:1px solid #ccc; border-radius:8px; padding:16px; width:250px; text-align:center; background:#f9f9f9; }
+.produto img { width:100%; height:auto; border-radius:5px; margin-bottom:10px; }
+button { padding:8px 12px; background:black; color:white; border:none; border-radius:5px; cursor:pointer; }
+button:hover { background:#128c7e; }
